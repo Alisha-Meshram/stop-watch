@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stop-Watch</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section id="stop-watch">
+      <div class="container">
+        <div class="main-heading">
+          <h1>Stop Watch</h1>
+          <div class="underline"></div>
+        </div>
+
+        <div class="watch-box">
+          <div class="top-part">
+            <div class="symbol">
+              <span class="red"><i class="fa-solid fa-circle"></i></span>
+              <span class="yellow"><i class="fa-solid fa-circle"></i></span>
+              <span class="green"><i class="fa-solid fa-circle"></i></span>
+            </div>
+            <div class="heading">
+              <h2>Remind Me at</h2>
+            </div>
+          </div>
+          <div class="middle-part">
+            <div class="icon-btn">
+              <button id="startBtn"><i class="fa-solid fa-play"></i></button>
+              <button id="stopBtn"><i class="fa-solid fa-square"></i></button>
+              <button id="resetBtn"><i class="fa-solid fa-arrow-rotate-right"></i>
+              </button>
+            </div>
+            <div class="time-box" id="displayTimer">
+              <div>
+                <button id="hours">00:</button>
+                <p>Hour</p>
+              </div>
+              <div>
+                <button id="minutes">00:</button>
+                <p>Minutes</p>
+              </div>
+              <div>
+                <button id="seconds">00:</button>
+                <p>Second</p>
+              </div>
+            </div>
+
+           
+          </div>
+          <div class="bottom-part">
+            <div class="left-heading">
+              <h3>Track your time with precision.</h3>
+            </div>
+           
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
